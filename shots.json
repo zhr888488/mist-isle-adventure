@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-village.jpg",
+    "query": "?shot=village"
+  },
+  {
+    "name": "2-snow.jpg",
+    "query": "?shot=snow"
+  },
+  {
+    "name": "3-glow-forest.jpg",
+    "query": "?shot=forest"
+  },
+  {
+    "name": "4-result.jpg",
+    "query": "?shot=result"
+  }
+]
